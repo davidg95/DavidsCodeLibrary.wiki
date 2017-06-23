@@ -5,7 +5,7 @@
 [View JavaDoc](https://jggcomputers.ddns.net/repo/public/docs/davidscodelibrary/)
 
 
-This is a collection of classes that I have created for general use. Use the links above to download the jar file or view the documentation.
+This is a collection of classes that I have created for general use. Use the links above to download the jar file or view the documentation. I maintain these packages when I have time. If you find any issues then let me know :).
 
 ## Buttons
 

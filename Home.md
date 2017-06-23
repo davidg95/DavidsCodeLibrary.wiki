@@ -7,25 +7,25 @@
 
 This is a collection of classes that I have created for general use. Use the links above to download the jar file or view the documentation.
 
-# Buttons
+## Buttons
 
-## JSwitch
+### JSwitch
 
 JSwitch is a Swing GUI element, It currently does not work very well.
 
 
-# Dialogs
+## Dialogs
 
-## BigPrompt
+### BigPrompt
 
 BigPrompt is a message dialog which is larger then the standard JOptionPane, geared for use in touch screen displays.
 
 
-## BigYesNoPrompt
+### BigYesNoPrompt
 
 BigYesNoPrompt is a dialog which displays a message and lets the use select yes or no, the option the select is returned from the calling method.
 
 
-## CodeEntry
+### CodeEntry
 
 CodeEntry is a dialog which asks the user to enter a code. The code can be entered in a password field or a standard text field.

@@ -1,5 +1,7 @@
 Welcome to the DavidsCodeLibrary wiki!
+
 [Click here to download the latest version](https://jggcomputers.ddns.net/repo/public/DavidsCodeLibrary.jar)
+
 [View JavaDoc](https://jggcomputers.ddns.net/repo/public/docs/davidscodelibrary/)
 
 
